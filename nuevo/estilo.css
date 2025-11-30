@@ -1,0 +1,119 @@
+/* ======= ESTILO TECNOLÓGICO ELEGANTE ======= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0d1117; /* Fondo oscuro profesional */
+    color: #e6e6e6;
+}
+
+/* ==== NAVBAR ==== */
+nav {
+    background: rgba(0, 119, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 18px 35px;
+    border-bottom: 1px solid rgba(0, 119, 255, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h3 {
+    color: #00aaff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #cfe8ff;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+    text-shadow: 0 0 6px #00aaff;
+}
+
+/* ==== ENCABEZADO ==== */
+header {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 119, 255, 0.2),
+        transparent
+    );
+}
+
+header h1 {
+    font-size: 2.7rem;
+    color: #00aaff;
+    text-shadow: 0 0 10px rgba(0, 170, 255, 0.5);
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #9abed3;
+}
+
+/* ==== TÍTULOS DE SECCIONES ==== */
+h2 {
+    color: #00aaff;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-left: 4px solid #00aaff;
+    padding-left: 10px;
+}
+
+/* ==== CONTENEDOR DE SECCIONES ==== */
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ==== TARJETAS TECNOLÓGICAS ==== */
+.card {
+    background: #161b22;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 170, 255, 0.15);
+    box-shadow: 0 0 15px rgba(0, 170, 255, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00aaff;
+    box-shadow: 0 0 20px rgba(0, 170, 255, 0.25);
+}
+
+/* ==== GRID ==== */
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* ==== CONTACTO ==== */
+#contacto p strong {
+    color: #00aaff;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background: #0b0f14;
+    color: #7ba7c9;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(0, 170, 255, 0.2);
+}
